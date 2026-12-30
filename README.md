@@ -9,8 +9,8 @@
 - Existing movement, farming, building, inventory, save/load and audio retained.
 
 ## Install raylib
-Download raylib https://github.com/raysan5/raylib/archive/refs/tags/6.2.zip
-Copy your existing raylib 6.2 directory to `third_party/raylib-6.2`.
+- Download raylib https://github.com/raysan5/raylib/archive/refs/tags/6.2.zip
+- Copy your existing raylib 6.2 directory to `third_party/raylib-6.2`.
 
 ## Build (MSYS2 UCRT64 PowerShell)
 ```powershell
