@@ -1,0 +1,23 @@
+# Build files
+build/
+cmake-build-*/
+out/
+
+# Executables and object files
+*.exe
+*.o
+*.obj
+*.a
+*.dll
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+
+# Save game
+villagelife_save.dat
+
+# Temporary files
+*.tmp
+*.log
